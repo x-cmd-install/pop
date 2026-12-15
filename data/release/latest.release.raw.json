@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6335,
       "digest": "sha256:8b6872d1a4345e4961de90ead4cfb6fcc4a4807f11cbba9a7f986355f6b39ebe",
-      "download_count": 274,
+      "download_count": 280,
       "created_at": "2026-08-20T12:29:01Z",
       "updated_at": "2026-08-20T12:29:01Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10279,
       "digest": "sha256:6d8dc7f70cefd901841f3c21586638eb5740ca4e3760016f61ffb263873b7a10",
-      "download_count": 158,
+      "download_count": 162,
       "created_at": "2026-08-20T12:29:01Z",
       "updated_at": "2026-08-20T12:29:01Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/checksums.txt.sigstore.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 34950,
       "digest": "sha256:8629d7fd341df78c28f9e7a1fc4dcaae540d8175fdd47077234aab8969e27bef",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop-0.5.0.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 4946500,
       "digest": "sha256:2e06445a916dcb8ddf122b135b64211ad1047907bf5ab6fae044fbb9a4aec792",
-      "download_count": 32,
+      "download_count": 33,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_aarch64.apk"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5261915,
       "digest": "sha256:a42e54311f15175006c558aca8ae88366727dd80a101ba91bf8edcf419442e7a",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_armhf.apk"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 5251885,
       "digest": "sha256:62350c6d21cd70b4ccdf15b18cd36faf6e3199ba0769044301a37af14a6ea992",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_armv7.apk"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 4993950,
       "digest": "sha256:2a0e8cdc70c51e8e49af54e5e1a366b654376f7f673e2804f1c35ac0b31231ad",
-      "download_count": 466,
+      "download_count": 467,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Darwin_arm64.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 4778410,
       "digest": "sha256:1e5ef9d2a29f6f6d6ca532e6100309063325b0af25cf1797603f8de18edfe215",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Freebsd_arm64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 5069264,
       "digest": "sha256:8c3c23732874570174e45610eeaaf4cba0d0035632fba401c550102358b8a98d",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Freebsd_armv7.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 4808584,
       "digest": "sha256:79a4785d48548974a225ad44f160de447e627ba9291e973341c5fcb9fd96e0f5",
-      "download_count": 195,
+      "download_count": 196,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Linux_arm64.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 5299034,
       "digest": "sha256:5017aad5378fede81c5879e4205f869a5a94841df3b65649c0248ab1a6a3d536",
-      "download_count": 633,
+      "download_count": 636,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Linux_x86_64.tar.gz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 4770744,
       "digest": "sha256:7455dca3d0fb7110a72fc7827fbc2f186b0534459a83a3e7354d1ede46b6cbc6",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Netbsd_arm64.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 5066222,
       "digest": "sha256:37dd49933f4c7250c344a826ab0101e1753f3fc7fc6e38fa12592ab8d9f919d5",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Netbsd_armv6.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 5057450,
       "digest": "sha256:abda7742624ef15d0a75862edc331e35e808518911b54ad1c664a72f97a882e4",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Netbsd_armv7.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 5073766,
       "digest": "sha256:f73e1e5557c5473dc48152d068a22950a801695a0f32c0e87087bf8c67b950ae",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Netbsd_i386.tar.gz"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 4778718,
       "digest": "sha256:50f4857902d3f6f77737bd61ccb837c414ce9e3714a4d46e14cb1497bf3ff76f",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Openbsd_arm64.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 5075669,
       "digest": "sha256:7b20bbbaf1a6eb06e66f4978a35e1e50995600f7a61f993a0c3d2b50776bcb7d",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Openbsd_armv6.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 5067895,
       "digest": "sha256:c2b2ef2d8c1f6809c2e92b0e6381f84c34252c425157e8ab88899df2bcc6b9eb",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Openbsd_armv7.tar.gz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 5350060,
       "digest": "sha256:468ae20b88fd590f08d3b3995152aa463b5561079f8787951773d4c779ffe36a",
-      "download_count": 373,
+      "download_count": 381,
       "created_at": "2026-08-20T12:28:57Z",
       "updated_at": "2026-08-20T12:28:58Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Windows_i386.zip"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 5465224,
       "digest": "sha256:5ef4ac43bb8b0ef256500dbce2d62ed79094742ec1d772a8d1f569c06b2e488e",
-      "download_count": 666,
+      "download_count": 673,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_Windows_x86_64.zip"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 5275602,
       "digest": "sha256:e850ad7c21578cdb32bab39b37e04c6eed3691879f1c0232fb3d80d93bf13e03",
-      "download_count": 159,
+      "download_count": 160,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_x86.apk"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 5490477,
       "digest": "sha256:d4af06ceebf5d67e0b74447f7f57f2a85e7fa39beecf685a51da3b2950052348",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-08-20T12:28:58Z",
       "updated_at": "2026-08-20T12:28:59Z",
       "browser_download_url": "https://github.com/charmbracelet/pop/releases/download/v0.5.0/pop_0.5.0_x86_64.apk"
