@@ -32,7 +32,7 @@ Total: **2,190** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-08-20)
-- **Last commit**: 2026-11-09
+- **Last commit**: 2027-01-02
 - **Assets in release**: 67
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **2,190** lines of code across **22** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 7 · **Merged PRs**: 93 · **Open PRs**: 10 · **Closed issues**: 20 · **Open issues**: 21 · **Commits**: 204
+- **Releases**: 7 · **Merged PRs**: 93 · **Open PRs**: 10 · **Closed issues**: 20 · **Open issues**: 21 · **Commits**: 205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-10-03 | 0 | 1 | 1 | 0 | 0 | 1 |
-| last180d | 2026-07-05 | 3 | 9 | 3 | 0 | 1 | 12 |
-| 360d | 2026-01-06 | 5 | 18 | 4 | 1 | 3 | 59 |
-| last720d | 2025-01-11 | 5 | 47 | 8 | 3 | 6 | 92 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 1 |
+| last60d | 2026-11-03 | 0 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-10-04 | 0 | 1 | 1 | 0 | 0 | 2 |
+| last180d | 2026-07-06 | 2 | 8 | 3 | 0 | 1 | 13 |
+| 360d | 2026-01-07 | 5 | 18 | 4 | 1 | 3 | 60 |
+| last720d | 2025-01-12 | 5 | 47 | 8 | 3 | 6 | 93 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for pop lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:08:52Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:40:03Z._
