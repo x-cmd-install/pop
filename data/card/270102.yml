@@ -1,0 +1,121 @@
+about:
+  description: "Send emails from your terminal 📬"
+  license: MIT
+  homepage: 
+  head: 1ae4700
+  archived: false
+  latestVersion: "v0.5.0"
+  latestRelease: "v0.5.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T06:39:54Z
+timeline:
+  created: 2023-06-21
+  lastCommit: 2027-01-02
+  lastVersion: 2026-08-20
+  lastRelease: 2026-08-20
+  lastPrerelease: 
+popularity:
+  star: 2947
+  watcher: 5
+  fork: 79
+  release: 7
+  contributor: 24
+  pullRequest: 141
+  issue: 41
+language:
+  Go: 75596
+  Dockerfile: 94
+totalBytes: 75690
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 1
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 2
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 0
+    commit: 2
+  last180d:
+    since: 2026-07-06
+    release: 2
+    mergedPR: 8
+    openPR: 3
+    closedIssue: 0
+    openIssue: 1
+    commit: 13
+  last360d:
+    since: 2026-01-07
+    release: 5
+    mergedPR: 18
+    openPR: 4
+    closedIssue: 1
+    openIssue: 3
+    commit: 60
+  last720d:
+    since: 2025-01-12
+    release: 5
+    mergedPR: 47
+    openPR: 8
+    closedIssue: 3
+    openIssue: 6
+    commit: 93
+total:
+  release: 7
+  mergedPR: 93
+  openPR: 10
+  closedIssue: 20
+  openIssue: 21
+  commit: 205
+---
+path: /home/runner/.x-repo/github.com/charmbracelet/pop
+collectedAt: 2027-01-02T06:39:54Z
+loc:
+  Go:
+    code: 2144
+    comments: 176
+    blanks: 295
+    files: 14
+  Yaml:
+    code: 43
+    comments: 0
+    blanks: 10
+    files: 1
+  Dockerfile:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 281
+    blanks: 139
+    files: 5
+  Text:
+    code: 0
+    comments: 10
+    blanks: 0
+    files: 1
+total:
+  code: 2230
+  comments: 470
+  blanks: 446
+  files: 22
+---
+
+---
